@@ -79,6 +79,10 @@ The app is served from a `kombimester` sub-path: `<base href>` in [`wwwroot/inde
 
 The game is not on the KidsGames front page yet. To add it, put a card in `KidsGames/index.html` and run `tools/make-icons.ps1 -FrontPageDir ..\KidsGames\billeder` to copy the icon there.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
